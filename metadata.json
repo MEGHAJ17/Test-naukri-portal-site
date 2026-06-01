@@ -1,0 +1,6 @@
+{
+  "name": "Ethical Job Board",
+  "description": "An interactive Naukri-like job portal focusing on realistic job requirements for MNCs, with transparent referral/filled status indicators and intuitive hiring dashboards with simplified scheduling for startups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
